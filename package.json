@@ -2,7 +2,7 @@
   "name": "electron-runtime-check",
   "version": "0.1.0",
   "description": "Verify that Electron main-process imports resolve inside the packaged app.",
-  "license": "AGPL-3.0-only",
+  "license": "MIT",
   "author": "Eastechs, LLC",
   "type": "module",
   "engines": {

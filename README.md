@@ -58,4 +58,4 @@ The check scans application code without executing it. Computed specifiers, impo
 
 ## License
 
-AGPL-3.0-only. Extracted from the [Trident runtime dependency checker](https://github.com/eastechs/trident/blob/a482193ce781cceee3b60e8de3fe5645a7c6d833/scripts/check-runtime-dependencies.js).
+MIT. Extracted from the [Trident runtime dependency checker](https://github.com/eastechs/trident/blob/a482193ce781cceee3b60e8de3fe5645a7c6d833/scripts/check-runtime-dependencies.js).
