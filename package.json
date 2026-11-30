@@ -13,7 +13,7 @@
     "./after-pack": "./src/after-pack.js"
   },
   "bin": {
-    "electron-runtime-check": "./src/cli.js"
+    "electron-runtime-check": "src/cli.js"
   },
   "files": [
     "src"
@@ -40,5 +40,16 @@
     "@types/node": "^22.20.7",
     "eslint": "^10.16.0",
     "prettier": "^3.8.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eastechs/electron-runtime-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eastechs/electron-runtime-check/issues"
+  },
+  "homepage": "https://github.com/eastechs/electron-runtime-check#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   }
 }
