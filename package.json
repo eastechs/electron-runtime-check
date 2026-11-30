@@ -1,0 +1,44 @@
+{
+  "name": "electron-runtime-check",
+  "version": "0.1.0",
+  "description": "Verify that Electron main-process imports resolve inside the packaged app.",
+  "license": "AGPL-3.0-only",
+  "author": "Eastechs, LLC",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "exports": {
+    ".": "./src/check.js",
+    "./after-pack": "./src/after-pack.js"
+  },
+  "bin": {
+    "electron-runtime-check": "./src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "electron",
+    "electron-builder",
+    "asar",
+    "dependencies"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "types": "tsc --noEmit",
+    "lint": "eslint src test",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@electron/asar": "^4.3.4",
+    "import-meta-resolve": "^4.2.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.7",
+    "eslint": "^10.16.0",
+    "prettier": "^3.8.2"
+  }
+}
